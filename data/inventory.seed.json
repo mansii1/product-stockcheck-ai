@@ -1,0 +1,17 @@
+[
+  { "id": "clock-mould", "name": "Clock Mould", "quantity": 5, "unit": "piece" },
+  { "id": "flower-mould", "name": "Flower Mould", "quantity": 2, "unit": "piece" },
+  { "id": "clock-machine", "name": "Clock Machine (Movement)", "quantity": 10, "unit": "piece" },
+  { "id": "clock-needles", "name": "Clock Needles (Hands Set)", "quantity": 25, "unit": "set" },
+  { "id": "art-resin", "name": "Art Resin", "quantity": 1000, "unit": "g" },
+  { "id": "resin-hardener", "name": "Resin Hardener", "quantity": 500, "unit": "g" },
+  { "id": "clear-crystal", "name": "Clear Crystal", "quantity": 100, "unit": "g" },
+  { "id": "metal-leaf-charm", "name": "Metal Leaf Charm", "quantity": 0, "unit": "packet" },
+  { "id": "resin-pigment-set", "name": "Resin Pigment Set", "quantity": 8, "unit": "set" },
+  { "id": "glitter-flakes", "name": "Glitter Flakes", "quantity": 500, "unit": "g" },
+  { "id": "dried-flowers", "name": "Dried Flowers", "quantity": 250, "unit": "g" },
+  { "id": "silicone-mixing-cup", "name": "Silicone Mixing Cup", "quantity": 40, "unit": "piece" },
+  { "id": "wooden-photo-frame", "name": "Wooden Photo Frame", "quantity": 12, "unit": "piece" },
+  { "id": "led-fairy-lights", "name": "LED Fairy Lights", "quantity": 6, "unit": "piece" },
+  { "id": "aa-battery", "name": "AA Battery", "quantity": 30, "unit": "piece" }
+]
